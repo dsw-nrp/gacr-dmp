@@ -1,16 +1,10 @@
-{%- set eu_doc = assets("static/European_Commission_Document.png") -%}
-{%- set eu_flag = assets("static/Flag_of_Europe.png") -%}
-
+{%- set gacr_logo = assets("static/GACR-EN_RGB.svg") -%}
 <header>
   <center>
-  <img src="{{ eu_doc.src_value }}" height="78" width="160" class="eu-header" />
+  <img src="{{ gacr_logo.src_value }}" width="240" class="gacr-header" />
   </center>
-  <h1>{{data.meta.document.name}}</h1>
-  <center>
-  <img src="{{ eu_flag.src_value }}" height="213" width="320" class="eu-flag" />
-  </center>
+  <h1>{{ data.meta.document.name }}</h1>
   <h3>
-    Horizon Europe<br/>
     Data Management Plan
   </h3>
 
@@ -20,10 +14,14 @@
         <div class="version">{{version.name}}</div>
       {% endfor %}
       <div class="date">{{ data.meta.document.createdAt|datetime_format("%d %B %Y") }}</div>
+
+
     </div>
 
     <p class="note">
-      Data Management Plan created in {{ dc.config.service_name }} &laquo;<a href="{{ dc.config.service_url }}" target="_blank">{{ dc.config.service_url }}</a>&raquo;<br/> using {{ dc.pkg.name }} v{{ dc.pkg.version }} (<span class="package-id"><span class="organization-id">{{ dc.pkg.org_id }}</span>:<span class="km-id">{{ dc.pkg.km_id }}</span>:<span class="version">{{ dc.pkg.version }}</span></span>).
+        Corresponds with Data Management Plan Template of the Horizon&nbsp;Europe&nbsp;Program&nbsp;v1.1&nbsp;(1/4/2022) <br />
+
+      Data Management Plan created in <a href="{{ dc.config.service_url }}" target="_blank">{{ dc.config.service_name }}</a>
     </p>
   </div>
 </header>
