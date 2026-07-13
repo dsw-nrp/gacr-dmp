@@ -1,4 +1,4 @@
-# Horizon Europe DMP
+# GAČR DMP
 
 *This Data Management Plan (DMP) template was developed for projects funded by the [Grant Agency of the Czech Republic (GAČR)](https://gacr.cz/en/). It is based on the official [Horizon Europe Data Management Plan (DMP) template](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/report/data-management-plan_he_en.docx) and has been adapted for use in the Data Stewardship Wizard (DSW). The template is built on a DSW Knowledge Model tailored to the requirements and specific needs of the Czech National Repository Platform for Research Data.*
 
