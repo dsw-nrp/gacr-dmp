@@ -6,6 +6,10 @@
 
 This document template for DSW is available as open-source via GitHub Repository [dsw-nrp/gacr-dmp](https://github.com/dsw-nrp/gacr-dmp), you can [report issues](https://github.com/dsw-nrp/gacr-dmp/issues) there and fork it for customizations or contributions.
 
+## Issues and Contributing
+
+This document template for DSW is available as open-source via GitHub Repository [dsw-nrp/horizon-europe-dmp](https://github.com/dsw-nrp/horizon-europe-dmp), you can [report issues](https://github.com/dsw-nrp/horizon-europe-dmp/issues) there and fork it for customizations or contributions.
+
 ## Maintainers
 
 Responsible for the overall management and development of the document template, ensuring its continuous improvement, and overseeing contributions to maintain its integrity and relevance.
